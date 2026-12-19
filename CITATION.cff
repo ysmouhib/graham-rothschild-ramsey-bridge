@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "graham-rothschild-ramsey-bridge: Zero-Float Certificates, 2WL-DRUP Proofs, and Pure-Kernel Lean 4 Formalizations for Graham-Rothschild Parameter Words and 3-Uniform Hypergraph Ramsey Theory"
+message: "If you use the certificates, 2WL-DRUP proofs, verifiers, or Lean 4 formalization from this repository, please cite this software."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/graham-rothschild-ramsey-bridge"
+url: "https://github.com/ysmouhib/graham-rothschild-ramsey-bridge"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+keywords:
+  - Graham-Rothschild theorem
+  - parameter words
+  - hypergraph Ramsey numbers
+  - Sidon sets
+  - Golomb rulers
+  - Folkman numbers
+  - LYM inequality
+  - DRUP proof verification
+  - Lean 4
+abstract: >-
+  Standalone zero-float verification archive and 12-module Init-only Lean 4.35.0 formalization
+  (396 source theorems: 356 public and 40 helper, zero Mathlib, zero sorry, zero native_decide)
+  bridging Graham-Rothschild parameter words, Boolean lattice and Sidon/Golomb collapse,
+  Folkman walls, and 3-uniform hypergraph Ramsey theory. Includes 9 JSON certificate bundles,
+  3 sub-manifests, and 19 standalone 2-Watched-Literal DRUP proofs establishing exact small
+  Graham-Rothschild thresholds (GR(1,2;1,2) = 5, GR(2,2;0,2) = 7, symmetric and Folkman
+  variants), Sidon/Golomb ruler collapse, balanced-pair frame upper bounds (GR(2,3;0,4) <= 487,
+  GR(2,4;0,2) <= 641), chiral stepping-up and Cartesian tree internal path length identities,
+  zero-census R_3(4,4) <= 19 cherry/parity proofs, r_3(K_4^-) >= 13 and Clebsch K_17 /
+  Kalbfleisch-Stanton K_16 refutations, and split-cube LYM Cauchy-Schwarz steps.

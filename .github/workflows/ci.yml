@@ -1,0 +1,74 @@
+name: Verify Zero-Float Certificates and Pure-Kernel Lean 4 Proofs
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hygiene-and-zero-float-verify:
+    name: Stage 1 - Hygiene, Zero-Float Verifier & Tamper Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Static check for path leaks & static Lean lint
+        run: |
+          python - << 'EOF'
+          import pathlib, re
+          root = pathlib.Path(".")
+          leak_pat = re.compile(
+              r"[A-Za-z]:[\\/]Users[\\/][A-Za-z0-9._-]+|/(?:Users|home|root|mnt)/[A-Za-z0-9._-]+/|file:[\/]{3}|2612\.x{3,}",
+              re.I,
+          )
+          for p in root.rglob("*"):
+              if not p.is_file() or ".git" in p.parts or ".lake" in p.parts:
+                  continue
+              if p.suffix in {".py", ".md", ".lean", ".yml", ".yaml", ".toml", ".cff", ".json", ".txt"}:
+                  txt = p.read_text(encoding="utf-8", errors="replace")
+                  assert not leak_pat.search(txt), f"Hygiene/path/placeholder leak in {p}"
+          print("Hygiene scan PASS.")
+          EOF
+          python -B lean/audit_lean_axioms.py --static-only
+      - name: Run master zero-float stdlib verifier (51 SHA-256 files + Parts A/B/C + 19 DRUPs)
+        run: python -B verify_all.py
+      - name: Run AST zero-float & tamper-rejection unit tests
+        run: python -B -m unittest discover -s tests -v
+
+  windows-lf-manifest-check:
+    name: Stage 2 - Windows Cross-Platform LF SHA-256 & Verifier Check
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run master verifier & unit tests on Windows
+        run: python -B -m unittest discover -s tests -v
+
+  lean4-pure-kernel-audit:
+    name: Stage 3 - Lean 4.35.0 Init-Only Build (12 Modules) & Dynamic Lean.collectAxioms Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    needs: hygiene-and-zero-float-verify
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install elan (Lean 4.35.0)
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build GRRamseyUnified (12 Init-only modules) & run dynamic Lean.collectAxioms audit
+        run: python -B lean/audit_lean_axioms.py

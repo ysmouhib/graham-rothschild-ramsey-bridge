@@ -1,0 +1,251 @@
+{
+  "certificate_id": "CERT_03_gr_frame_upper_bounds",
+  "m2_boolean_GR_2_2_0_r": [
+    {
+      "r": 2,
+      "upper_bound": 8,
+      "blocks": [
+        6,
+        2
+      ],
+      "E1": 6,
+      "s1": 1,
+      "closed_form_ceiling": 11
+    },
+    {
+      "r": 3,
+      "upper_bound": 18,
+      "blocks": [
+        12,
+        6
+      ],
+      "E1": 63,
+      "s1": 5,
+      "closed_form_ceiling": 22
+    },
+    {
+      "r": 4,
+      "upper_bound": 31,
+      "blocks": [
+        22,
+        9
+      ],
+      "E1": 180,
+      "s1": 8,
+      "closed_form_ceiling": 36
+    },
+    {
+      "r": 5,
+      "upper_bound": 47,
+      "blocks": [
+        36,
+        11
+      ],
+      "E1": 330,
+      "s1": 9,
+      "closed_form_ceiling": 52
+    },
+    {
+      "r": 6,
+      "upper_bound": 66,
+      "blocks": [
+        52,
+        14
+      ],
+      "E1": 630,
+      "s1": 12,
+      "closed_form_ceiling": 71
+    },
+    {
+      "r": 7,
+      "upper_bound": 87,
+      "blocks": [
+        65,
+        22
+      ],
+      "E1": 1771,
+      "s1": 27,
+      "closed_form_ceiling": 93
+    },
+    {
+      "r": 8,
+      "upper_bound": 111,
+      "blocks": [
+        86,
+        25
+      ],
+      "E1": 2600,
+      "s1": 30,
+      "closed_form_ceiling": 117
+    },
+    {
+      "r": 9,
+      "upper_bound": 137,
+      "blocks": [
+        108,
+        29
+      ],
+      "E1": 3915,
+      "s1": 36,
+      "closed_form_ceiling": 144
+    },
+    {
+      "r": 10,
+      "upper_bound": 166,
+      "blocks": [
+        133,
+        33
+      ],
+      "E1": 5610,
+      "s1": 42,
+      "closed_form_ceiling": 173
+    }
+  ],
+  "m3_boolean_GR_2_3_0_r": [
+    {
+      "r": 2,
+      "upper_bound": 47,
+      "blocks": [
+        30,
+        11,
+        6
+      ],
+      "E1": 42,
+      "s1": 9,
+      "E2": 2772,
+      "s2": 90
+    },
+    {
+      "r": 3,
+      "upper_bound": 183,
+      "blocks": [
+        127,
+        34,
+        22
+      ],
+      "E1": 759,
+      "s1": 77,
+      "E2": 451605,
+      "s2": 3531
+    },
+    {
+      "r": 4,
+      "upper_bound": 487,
+      "blocks": [
+        369,
+        77,
+        41
+      ],
+      "E1": 3444,
+      "s1": 200,
+      "E2": 10342332,
+      "s2": 27960
+    }
+  ],
+  "m4_boolean_GR_2_4_0_2": {
+    "r": 2,
+    "upper_bound": 641,
+    "blocks": [
+      483,
+      105,
+      39,
+      14
+    ],
+    "E1": 210,
+    "s1": 49,
+    "E2": 163800,
+    "s2": 8190,
+    "E3": 911547000,
+    "s3": 1883700
+  },
+  "r3_two_block_grid_sharpness_at_18": {
+    "theorem": "On the 2-block split-word product grid K_{n1+1, n2+1}, n1+n2 = 18 is the exact 3-color threshold (UB proved by exact Lean 4 balanced-pair PHP: 13 * bp(7,3) = 65 > 63 = 3 * C(7,2); LB proved by SAT witnesses for all 8 splits of 17)",
+    "all_splits_of_17_sat_witnesses": {
+      "16_1": {
+        "n1": 16,
+        "n2": 1,
+        "grid_shape": [
+          17,
+          2
+        ],
+        "coloring": "0001010101010101010101010101010101"
+      },
+      "15_2": {
+        "n1": 15,
+        "n2": 2,
+        "grid_shape": [
+          16,
+          3
+        ],
+        "coloring": "000011012012012012012012012012012012012012012012"
+      },
+      "14_3": {
+        "n1": 14,
+        "n2": 3,
+        "grid_shape": [
+          15,
+          4
+        ],
+        "coloring": "021220121002102001022210210000212101021110210210102211122120"
+      },
+      "13_4": {
+        "n1": 13,
+        "n2": 4,
+        "grid_shape": [
+          14,
+          5
+        ],
+        "coloring": "0212120120002210221001122200121200011202102012201102102212011011201012"
+      },
+      "12_5": {
+        "n1": 12,
+        "n2": 5,
+        "grid_shape": [
+          13,
+          6
+        ],
+        "coloring": "020011021221112021102210022110201012121002210120100122001202211200220101212010"
+      },
+      "11_6": {
+        "n1": 11,
+        "n2": 6,
+        "grid_shape": [
+          12,
+          7
+        ],
+        "coloring": "021201202102012112200212100111220101001022122002122001111010220201110201021200021212"
+      },
+      "10_7": {
+        "n1": 10,
+        "n2": 7,
+        "grid_shape": [
+          11,
+          8
+        ],
+        "coloring": "0112202111200120200111020200211102120102210122100012121021221000101102221020201222010021"
+      },
+      "9_8": {
+        "n1": 9,
+        "n2": 8,
+        "grid_shape": [
+          10,
+          9
+        ],
+        "coloring": "001021022212120001220111020020221111101122100011210210112001220120012201012202102200100212"
+      }
+    },
+    "k13_7_n18_exact_php": {
+      "R1": 13,
+      "R2": 7,
+      "bp_7_3": 5,
+      "lhs_incidences": 65,
+      "rhs_candidates": 63
+    }
+  },
+  "tower_height_halving_formula": {
+    "shelah_classic_step": "m_i = r^(t^(sum_{j<i} m_j + d - i))  [tower height 2*d]",
+    "frame_vocabulary_step_t3": "m_i = r^(2^(d - i) * prod_{j<i} C(m_j + 2, 2))  [tower height d, saving 1 exponential per step]",
+    "d_for_GR_3_2_0_2": 7,
+    "d_for_GR_2_2_1_2": 5
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "certificate_id": "CERT_04_dual_and_hypergraph_bridge",
+  "dual_ramsey_DR_2_3_r_sandwich": {
+    "formula": "s(r) + 2 <= DR(2, 3, r) = GR(1, 2, 1, r) + 1 <= R_r(3)",
+    "records_r_1_to_7": [
+      {
+        "r": 1,
+        "schur_lb_DR": 3,
+        "ramsey_ub_DR": 3,
+        "exact": true,
+        "source_R_r_3": "R_1(3) = 3"
+      },
+      {
+        "r": 2,
+        "schur_lb_DR": 6,
+        "ramsey_ub_DR": 6,
+        "exact": true,
+        "source_R_r_3": "s(2)=4, R_2(3)=6 => DR(2,3,2)=6"
+      },
+      {
+        "r": 3,
+        "schur_lb_DR": 15,
+        "ramsey_ub_DR": 17,
+        "exact": false,
+        "source_R_r_3": "s(3)=13, R_3(3)=17"
+      },
+      {
+        "r": 4,
+        "schur_lb_DR": 46,
+        "ramsey_ub_DR": 61,
+        "exact": false,
+        "source_R_r_3": "s(4)=44, R_4(3)<=61 (Tatarevic 2026; DS1 <=62)"
+      },
+      {
+        "r": 5,
+        "schur_lb_DR": 162,
+        "ramsey_ub_DR": 302,
+        "exact": false,
+        "source_R_r_3": "s(5)=160 (Heule 2018), R_5(3)<=302 (Mouhib Track B; DS1 <=307)"
+      },
+      {
+        "r": 6,
+        "schur_lb_DR": 538,
+        "ramsey_ub_DR": 1808,
+        "exact": false,
+        "source_R_r_3": "s(6)>=536 (Fredricksen-Sweet), R_6(3)<=1808 (Mouhib Track B; DS1 <=1838)"
+      },
+      {
+        "r": 7,
+        "schur_lb_DR": 1682,
+        "ramsey_ub_DR": 12650,
+        "exact": false,
+        "source_R_r_3": "s(7)>=1680, R_7(3)<=12650 (Mouhib Track B Parity Farkas LP; DS1 <=12861)"
+      }
+    ]
+  },
+  "hypergraph_K5_3_to_HJ_T2_4_isomorphism": {
+    "bijection_triple_to_T2_4_cell": {
+      "012": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "013": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "014": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "023": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "024": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "034": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "123": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "124": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "134": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "234": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "total_2colorings_of_10_triples": 1024,
+    "valid_K4_3_free_2colorings": 512,
+    "odd_2vs2_quadruple_distribution": {
+      "1": 240,
+      "3": 260,
+      "5": 12
+    },
+    "max_monochromatic_cherries_out_of_30": 14,
+    "max_cherry_density": "7/15",
+    "stepping_down_free_R3_4_4_upper_bound": 19
+  }
+}

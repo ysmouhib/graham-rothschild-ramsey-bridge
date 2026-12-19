@@ -1,0 +1,32 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Lean 4 build artifacts
+lean/.lake/
+lean/build/
+
+# Never track LaTeX or PDF manuscripts in this repository
+paper/
+*.pdf
+*.tex
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS / editor clutter & temporary generator files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+certificates/_tmp_*.json

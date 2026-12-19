@@ -1,0 +1,211 @@
+{
+  "schema": "gr-ramsey-bridge-manifest-v1",
+  "hash_algorithm": "sha256",
+  "file_count": 51,
+  "files": {
+    "lean/CheckAxioms.lean": {
+      "bytes": 1916,
+      "sha256": "c4de1455a62cbba16cf72f38f0b7e36506011c146601a699591f93fe2a3f3712"
+    },
+    "lean/GRBreakthrough.lean": {
+      "bytes": 159,
+      "sha256": "dad76442e9b962f9675d3e28fe05f4ebc97f9a3716d647b9beddbffe020540e8"
+    },
+    "lean/GRBreakthrough/CategoryBridge.lean": {
+      "bytes": 4934,
+      "sha256": "214246640e441a5c97e8adea6ba55bf05d46284e84fc257fc4292a89856b9d2f"
+    },
+    "lean/GRBreakthrough/FrameUpperBounds.lean": {
+      "bytes": 10346,
+      "sha256": "dbd2391e1ce5ff652f22498d28eeefd762d590b6725f57d3612f52dac406b66b"
+    },
+    "lean/GRBreakthrough/HypergraphParityBridge.lean": {
+      "bytes": 5060,
+      "sha256": "f13fee09b7b9a9f40fd88bd62d8d2b225f892c146d2b2f295b7f0ce408cf5929"
+    },
+    "lean/GRBreakthrough/SidonAndSimplex.lean": {
+      "bytes": 5615,
+      "sha256": "92e9d0186ed77cab2639f0369ff12b1f30bea9791c1794e5e6cabacf17508821"
+    },
+    "lean/GRBridgeParts.lean": {
+      "bytes": 242,
+      "sha256": "246732b0a9deb10d8cf589221b6da22a542ae899f460f5d5ee5c81f5521879b9"
+    },
+    "lean/GRBridgeParts/GRBridge_Part1_CategoryAndQuotients.lean": {
+      "bytes": 24808,
+      "sha256": "3b31cac88b250a985e37c83ed332966736ef98805bef28c218de8f4158121ba4"
+    },
+    "lean/GRBridgeParts/GRBridge_Part2_FolkmanWallAndBrackets.lean": {
+      "bytes": 74032,
+      "sha256": "4b1e73f5bcb9484305b8a6eedfe6f8d3e5aba37b6c72fb6c35a18781dcc85bcc"
+    },
+    "lean/GRBridgeParts/GRBridge_Part3_HypergraphParityAndConservation.lean": {
+      "bytes": 85071,
+      "sha256": "10deba57dd443b8c5f2c481e96c824627cb7c1b5f29b1db93063f19c060c6bdb"
+    },
+    "lean/GRBridgeParts/GRBridge_Part4_BooleanCollapseAndLYM.lean": {
+      "bytes": 104124,
+      "sha256": "1ebc867c85334f82585c313dd4ca3dd1aa4a2d1014167b97f839a472a50416fe"
+    },
+    "lean/GRRamseyBridge.lean": {
+      "bytes": 147,
+      "sha256": "05c2c57dde81e74ce5efad0a4152dbd6652fda2a6ad88cd0440c52c21c6651c6"
+    },
+    "lean/GRRamseyBridge/Basic.lean": {
+      "bytes": 49578,
+      "sha256": "23a2b491bb0c8865d4657d15e051bd6079cf32a49f1955e88137b6286d870334"
+    },
+    "lean/GRRamseyBridge/ChiralSteppingUp.lean": {
+      "bytes": 42532,
+      "sha256": "55f37a05bc212473e204d24fc33fc7a30cb00edbcd65b8e2666fa2fc91fad03b"
+    },
+    "lean/GRRamseyBridge/InternalPathLength.lean": {
+      "bytes": 9053,
+      "sha256": "ca968a78ca9f9ada64963bad818bcf1c7aa7f0f8d2d5797486302b8bd2896284"
+    },
+    "lean/GRRamseyBridge/MulticolorOnline.lean": {
+      "bytes": 45610,
+      "sha256": "da079df76540b30e5af886fef503588f24f79f558ef01e4437c289d7de814626"
+    },
+    "lean/lakefile.toml": {
+      "bytes": 227,
+      "sha256": "2c221e29aade06e2016e5fe1863499521ca9aa27db95f7c5b3a10e6af979f769"
+    },
+    "lean/lean-toolchain": {
+      "bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "part_a_hypergraph/certificates/CERT_01_chiral_stepping_up.json": {
+      "bytes": 6843,
+      "sha256": "1617d447c05f2161e8f6824bb12366abb2650d5a7c8609609492b55f4d042257"
+    },
+    "part_a_hypergraph/certificates/CERT_02_multicolor_online_upper.json": {
+      "bytes": 18610,
+      "sha256": "b668480b6b85c5af8259bcc6219964b07e6e0e8cf8998a68390ad585a09fdef0"
+    },
+    "part_a_hypergraph/certificates/CERT_03_offdiag_palette_and_gr_bridge.json": {
+      "bytes": 536326,
+      "sha256": "f9877d2c58842039e2b8d3cac38a3432697236367312fa84ad195c3efd8e2cd1"
+    },
+    "part_a_hypergraph/certificates/manifest.json": {
+      "bytes": 707,
+      "sha256": "e281538cee884ef8ce5bbd80e4395870f021b065277cd33fa41326bdcc5443cf"
+    },
+    "part_a_hypergraph/verify_all.py": {
+      "bytes": 20639,
+      "sha256": "d46934498ab0a0fe1637d689e57a12d579d679bd88d6614f8631bd2116680d9e"
+    },
+    "part_b_breakthrough/certificates/CERT_01_gr_exact_and_sidon.json": {
+      "bytes": 2532,
+      "sha256": "d3c994b2edfca63e402b00f1301c8c4520a67bb22d7e4ad612e7ab823687909c"
+    },
+    "part_b_breakthrough/certificates/CERT_02_gr_simplex_lower_bounds.json": {
+      "bytes": 3790,
+      "sha256": "969c5b311dba900d5ba2d03a2f62bdf8781cbe22f6929f551237f5726965c85c"
+    },
+    "part_b_breakthrough/certificates/CERT_03_gr_frame_upper_bounds.json": {
+      "bytes": 4909,
+      "sha256": "20fad19b736ea7d3ef9b61988318604e828fab7f1bbe3aeabbf8dbd1765b88e4"
+    },
+    "part_b_breakthrough/certificates/CERT_04_dual_and_hypergraph_bridge.json": {
+      "bytes": 2567,
+      "sha256": "b376487ba4b2a5ef24bc9379c7e1437336e9367b1eda64d5def46109d38727b6"
+    },
+    "part_b_breakthrough/certificates/drup/GR_1_2_1_2_n5_unrestricted.drup": {
+      "bytes": 606,
+      "sha256": "61401632fcbc58b9cddbb526e51c3fb4238d6887b0753f8ea0eeb8e44254b879"
+    },
+    "part_b_breakthrough/certificates/drup/GR_2_2_0_2_n7_unrestricted.drup": {
+      "bytes": 46778,
+      "sha256": "3f1be1ed3029b00522f91106fca9f79f83151b0d866e8f16ceeb64507df3d221"
+    },
+    "part_b_breakthrough/certificates/drup/GR_min_sz_1_2_1_3_n14.drup": {
+      "bytes": 111714,
+      "sha256": "5807eb3e2fa2812f182afc75b3e1731e7adf99bbe6402c3289fa58dccbf238ec"
+    },
+    "part_b_breakthrough/certificates/drup/GR_otype_1_3_1_2_n41_folkman.drup": {
+      "bytes": 128182,
+      "sha256": "b52c25476ab2a20820dd9584c76590e29fed392c24892484099b2e1c20471926"
+    },
+    "part_b_breakthrough/certificates/drup/GR_sym_2_2_0_3_n14_sidon3.drup": {
+      "bytes": 30973,
+      "sha256": "6bb54e471964bc8bdd365c9e2dcbc98a8676c2a54308aca438886411d77f10c1"
+    },
+    "part_b_breakthrough/certificates/drup/GR_sym_2_3_0_2_n20_hilbert3.drup": {
+      "bytes": 22289,
+      "sha256": "40594a35adc0a9b78a0b74400ccac242752fb16e2290ea9f8ec5c9189682faa9"
+    },
+    "part_b_breakthrough/certificates/manifest.json": {
+      "bytes": 1794,
+      "sha256": "237ae126b1b98d1f5f0de7243d98b7ee9f371e67ae19e89e5b0d50533d9e97bf"
+    },
+    "part_b_breakthrough/verify_all_bridge.py": {
+      "bytes": 19125,
+      "sha256": "601393c0f1c4fb03e557f2a6e516b64e327b6ccd7525285a921081d3ffffbb85"
+    },
+    "part_c_gr_bridge/certificates/CERT_GR_EXACT_AND_K4MINUS.json": {
+      "bytes": 26512,
+      "sha256": "3af4d76182c8b6171c9c546041f5bb9ff0cee587d2acc6167425f214ece5ab69"
+    },
+    "part_c_gr_bridge/certificates/CERT_STEP3_ZERO_CENSUS_AND_LYM.json": {
+      "bytes": 17512,
+      "sha256": "1445f47df301419133ed9a0e6df3e7efb25825b8a06d03226f8611f5bf7b73f9"
+    },
+    "part_c_gr_bridge/certificates/GR_full_1_2_1_2_eq_5_n5.drup": {
+      "bytes": 219,
+      "sha256": "5bc2f90cabdcc087725c7b4b3cbcc9b75a9aa8bd09b20fa18fb1f99e1fbac073"
+    },
+    "part_c_gr_bridge/certificates/GR_full_2_2_0_2_eq_7_n7.drup": {
+      "bytes": 6178,
+      "sha256": "86c033ad495f12e84f1c28ef255498ad01fb87b28c37616e8d17ff6671ccc315"
+    },
+    "part_c_gr_bridge/certificates/GR_sym_1_2_1_2_eq_5_n5.drup": {
+      "bytes": 24,
+      "sha256": "56c0a79f8b548d096702ac5b8c195d284d7e4ae12b9c7339e68545d7d46e3ae7"
+    },
+    "part_c_gr_bridge/certificates/GR_sym_1_2_1_3_eq_14_n14.drup": {
+      "bytes": 3437,
+      "sha256": "0606b1b5d206b313a519255528612eb451fcbdfe758207639b99c504adfbf30b"
+    },
+    "part_c_gr_bridge/certificates/GR_sym_1_3_1_2_eq_41_n41.drup": {
+      "bytes": 34014,
+      "sha256": "25b1010d8806b6ea02425c2ecf90a2f766deed94dac326abd68df0573156821d"
+    },
+    "part_c_gr_bridge/certificates/GR_sym_1int_1_3_2_2_eq_11_n11.drup": {
+      "bytes": 114866,
+      "sha256": "cb1869992a1e9ba07abb2f447063e3c03123ec216294349511ef343127d39452"
+    },
+    "part_c_gr_bridge/certificates/GR_sym_2_2_0_2_eq_7_n7.drup": {
+      "bytes": 122,
+      "sha256": "da938d9ebc4546b311f13ef5697fcebd8ee34332a2ece9b63301197fa984f831"
+    },
+    "part_c_gr_bridge/certificates/GR_sym_2_2_0_3_eq_14_n14.drup": {
+      "bytes": 99782,
+      "sha256": "fee6a910e7d27e298ee31acc6d610b16d9cf8aca967dd342e29b604c04645434"
+    },
+    "part_c_gr_bridge/certificates/GR_sym_2_3_0_2_eq_20_n20.drup": {
+      "bytes": 8508,
+      "sha256": "8ef30e7c633f8be0b101ea0fcabd3bf9bc529d0e19ef25ab6023de7b541a9c95"
+    },
+    "part_c_gr_bridge/certificates/K8_gallai_zero_rainbow_K4minus.drup": {
+      "bytes": 192103,
+      "sha256": "4581173d0b8f2dc89d26f01d9f8fa21a26db6fc5fed58b2905e8b1c4ad8d2d75"
+    },
+    "part_c_gr_bridge/certificates/kalbfleisch_stanton_K16_exhaustion_zero_census.drup": {
+      "bytes": 78072,
+      "sha256": "62f3c84d7bcd33b9d06fd4ace67a6ea56dd9cd7b00e435909a9fe0ba2d13859b"
+    },
+    "part_c_gr_bridge/certificates/r3_K4minus_K17_clebsch_class1.drup": {
+      "bytes": 297563,
+      "sha256": "2c2b85ccf9c861ebe185af8821debd156d4ccd6134bea5b39d91fd5b8f9f7b17"
+    },
+    "part_c_gr_bridge/certificates/r3_K4minus_K17_clebsch_class2.drup": {
+      "bytes": 257727,
+      "sha256": "2b1630fb96009bfd1df736dc3eee758d8d6eed99ebe5df4fcbf936aab04a1446"
+    },
+    "part_c_gr_bridge/verify_all.py": {
+      "bytes": 27016,
+      "sha256": "2f3b542f1bfee13f5424c0207bc55608a0c6b314db60fe921d2c9cfae5ef4bda"
+    }
+  }
+}

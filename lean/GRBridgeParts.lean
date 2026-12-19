@@ -1,0 +1,4 @@
+import GRBridgeParts.GRBridge_Part1_CategoryAndQuotients
+import GRBridgeParts.GRBridge_Part2_FolkmanWallAndBrackets
+import GRBridgeParts.GRBridge_Part3_HypergraphParityAndConservation
+import GRBridgeParts.GRBridge_Part4_BooleanCollapseAndLYM

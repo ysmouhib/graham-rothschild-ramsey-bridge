@@ -1,0 +1,12 @@
+name = "GRRamseyUnified"
+version = "0.1.0"
+defaultTargets = ["GRRamseyBridge", "GRBreakthrough", "GRBridgeParts"]
+
+[[lean_lib]]
+name = "GRRamseyBridge"
+
+[[lean_lib]]
+name = "GRBreakthrough"
+
+[[lean_lib]]
+name = "GRBridgeParts"

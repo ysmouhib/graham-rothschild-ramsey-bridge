@@ -1,0 +1,56 @@
+{
+  "suite": "gr_ramsey_bridge_breakthrough",
+  "total_files": 10,
+  "files": [
+    {
+      "path": "CERT_01_gr_exact_and_sidon.json",
+      "bytes": 2532,
+      "sha256": "d3c994b2edfca63e402b00f1301c8c4520a67bb22d7e4ad612e7ab823687909c"
+    },
+    {
+      "path": "CERT_02_gr_simplex_lower_bounds.json",
+      "bytes": 3790,
+      "sha256": "969c5b311dba900d5ba2d03a2f62bdf8781cbe22f6929f551237f5726965c85c"
+    },
+    {
+      "path": "CERT_03_gr_frame_upper_bounds.json",
+      "bytes": 4909,
+      "sha256": "20fad19b736ea7d3ef9b61988318604e828fab7f1bbe3aeabbf8dbd1765b88e4"
+    },
+    {
+      "path": "CERT_04_dual_and_hypergraph_bridge.json",
+      "bytes": 2567,
+      "sha256": "b376487ba4b2a5ef24bc9379c7e1437336e9367b1eda64d5def46109d38727b6"
+    },
+    {
+      "path": "drup/GR_1_2_1_2_n5_unrestricted.drup",
+      "bytes": 606,
+      "sha256": "61401632fcbc58b9cddbb526e51c3fb4238d6887b0753f8ea0eeb8e44254b879"
+    },
+    {
+      "path": "drup/GR_2_2_0_2_n7_unrestricted.drup",
+      "bytes": 46778,
+      "sha256": "3f1be1ed3029b00522f91106fca9f79f83151b0d866e8f16ceeb64507df3d221"
+    },
+    {
+      "path": "drup/GR_min_sz_1_2_1_3_n14.drup",
+      "bytes": 111714,
+      "sha256": "5807eb3e2fa2812f182afc75b3e1731e7adf99bbe6402c3289fa58dccbf238ec"
+    },
+    {
+      "path": "drup/GR_otype_1_3_1_2_n41_folkman.drup",
+      "bytes": 128182,
+      "sha256": "b52c25476ab2a20820dd9584c76590e29fed392c24892484099b2e1c20471926"
+    },
+    {
+      "path": "drup/GR_sym_2_2_0_3_n14_sidon3.drup",
+      "bytes": 30973,
+      "sha256": "6bb54e471964bc8bdd365c9e2dcbc98a8676c2a54308aca438886411d77f10c1"
+    },
+    {
+      "path": "drup/GR_sym_2_3_0_2_n20_hilbert3.drup",
+      "bytes": 22289,
+      "sha256": "40594a35adc0a9b78a0b74400ccac242752fb16e2290ea9f8ec5c9189682faa9"
+    }
+  ]
+}

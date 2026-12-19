@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "certificates": {
+    "CERT_01_chiral_stepping_up.json": {
+      "sha256": "1617d447c05f2161e8f6824bb12366abb2650d5a7c8609609492b55f4d042257",
+      "bytes": 6843,
+      "certificate_id": "CERT_01_chiral_stepping_up"
+    },
+    "CERT_02_multicolor_online_upper.json": {
+      "sha256": "b668480b6b85c5af8259bcc6219964b07e6e0e8cf8998a68390ad585a09fdef0",
+      "bytes": 18610,
+      "certificate_id": "CERT_02_multicolor_online_upper"
+    },
+    "CERT_03_offdiag_palette_and_gr_bridge.json": {
+      "sha256": "f9877d2c58842039e2b8d3cac38a3432697236367312fa84ad195c3efd8e2cd1",
+      "bytes": 536326,
+      "certificate_id": "CERT_03_offdiag_palette_and_gr_bridge"
+    }
+  }
+}

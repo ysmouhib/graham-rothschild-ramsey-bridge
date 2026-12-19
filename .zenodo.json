@@ -1,0 +1,25 @@
+{
+  "title": "graham-rothschild-ramsey-bridge: Zero-Float Certificates, 2WL-DRUP Proofs, and Pure-Kernel Lean 4 Formalizations for Graham–Rothschild Parameter Words and 3-Uniform Hypergraph Ramsey Theory (v1.0.0)",
+  "upload_type": "software",
+  "description": "<p>Standalone zero-float verification archive and 12-module <code>Init</code>-only pure-kernel <strong>Lean 4.35.0</strong> formalization (396 source theorems: 356 public and 40 helper, zero Mathlib, zero <code>sorry</code>, zero <code>native_decide</code>) bridging Graham–Rothschild parameter words, Sidon/Golomb collapse, Folkman walls, and 3-uniform hypergraph Ramsey theory.</p><ul><li><strong>Categorical Equivalence, Chiral Stepping-Up &amp; Online Bounds (<code>GRRamseyBridge</code>):</strong> Exact parameter-word to graph/hypergraph Ramsey equivalence, binary-tree internal path length <code>&Phi;(n)</code> closed form, chiral stepping-up colorings, and zero-float online degree-tree thresholds.</li><li><strong>Sidon/Golomb Collapse &amp; Balanced-Pair Frame Bounds (<code>GRBreakthrough</code>):</strong> Exact 2D Boolean subspace to Sidon/Golomb equivalence (<code>G(1..7) = [0,1,3,6,11,17,25]</code>), pure-integer balanced-pair frame upper bounds <code>GR(2,3;0,4) &le; 487</code> and <code>GR(2,4;0,2) &le; 641</code>, and 5-quad cherry caps.</li><li><strong>Folkman Walls, Zero-Census <code>R_3(4,4) &le; 19</code>, <code>r_3(K_4^-) &ge; 13</code> &amp; Split-Cube LYM (<code>GRBridgeParts</code>):</strong> Associative parameter-word composition, Folkman wall obstructions, 19 standalone 2WL-DRUP proofs (including exact <code>GR(1,2;1,2) = 5</code>, <code>GR(2,2;0,2) = 7</code>, Kalbfleisch–Stanton <code>K_{16}</code> zero-census exhaustion, and Clebsch <code>K_{17}</code> class-1/2 refutations), and split-cube LYM Cauchy–Schwarz steps.</li></ul>",
+  "creators": [
+    {
+      "name": "Mouhib, Younes",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "Graham-Rothschild theorem",
+    "parameter words",
+    "hypergraph Ramsey numbers",
+    "Sidon sets",
+    "Golomb rulers",
+    "Folkman numbers",
+    "DRUP verification",
+    "Lean 4"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-19"
+}

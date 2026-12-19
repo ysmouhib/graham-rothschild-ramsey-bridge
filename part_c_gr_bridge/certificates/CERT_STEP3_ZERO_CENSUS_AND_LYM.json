@@ -1,0 +1,1219 @@
+{
+  "schema": "gr-ramsey-bridge-step3-v2",
+  "r3_K4minus_le17_zero_census_stage1": {
+    "num_canonical_k16_solutions": 24,
+    "class_breakdown": {
+      "twisted_clebsch": 20,
+      "untwisted_gf16_clebsch": 4
+    },
+    "exhaustion_drup_file": "kalbfleisch_stanton_K16_exhaustion_zero_census.drup",
+    "exhaustion_rup_steps": 1156,
+    "exhaustion_deletions": 1855,
+    "explicit_isomorphisms_count": 24,
+    "explicit_isomorphisms": [
+      {
+        "sol_index": 0,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          8,
+          10,
+          12,
+          15,
+          11,
+          4,
+          14,
+          2,
+          3,
+          13,
+          5,
+          9,
+          6,
+          7
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 1,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          15,
+          1,
+          8,
+          10,
+          12,
+          14,
+          2,
+          3,
+          11,
+          4,
+          7,
+          13,
+          5,
+          9,
+          6
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 2,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          15,
+          1,
+          8,
+          10,
+          12,
+          3,
+          2,
+          14,
+          4,
+          11,
+          5,
+          13,
+          7,
+          6,
+          9
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 3,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          8,
+          10,
+          12,
+          15,
+          1,
+          2,
+          14,
+          4,
+          11,
+          3,
+          7,
+          6,
+          9,
+          5,
+          13
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 4,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          15,
+          1,
+          8,
+          10,
+          12,
+          14,
+          2,
+          3,
+          11,
+          4,
+          5,
+          13,
+          7,
+          6,
+          9
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 5,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          8,
+          1,
+          15,
+          12,
+          10,
+          4,
+          14,
+          2,
+          3,
+          11,
+          9,
+          6,
+          7,
+          13,
+          5
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 6,
+        "matched_class": "untwisted_gf16_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          10,
+          8,
+          12,
+          15,
+          11,
+          4,
+          14,
+          2,
+          3,
+          13,
+          5,
+          9,
+          6,
+          7
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 7,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          8,
+          10,
+          12,
+          15,
+          1,
+          4,
+          14,
+          2,
+          3,
+          11,
+          7,
+          6,
+          9,
+          5,
+          13
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 8,
+        "matched_class": "untwisted_gf16_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          10,
+          8,
+          12,
+          15,
+          14,
+          4,
+          11,
+          3,
+          2,
+          13,
+          5,
+          9,
+          6,
+          7
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 9,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          8,
+          1,
+          15,
+          12,
+          10,
+          2,
+          14,
+          4,
+          11,
+          3,
+          9,
+          6,
+          7,
+          13,
+          5
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 10,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          15,
+          1,
+          8,
+          10,
+          12,
+          3,
+          2,
+          14,
+          4,
+          11,
+          7,
+          13,
+          5,
+          9,
+          6
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 11,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          8,
+          1,
+          15,
+          12,
+          10,
+          4,
+          14,
+          2,
+          3,
+          11,
+          7,
+          6,
+          9,
+          5,
+          13
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 12,
+        "matched_class": "untwisted_gf16_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          10,
+          8,
+          12,
+          15,
+          11,
+          4,
+          14,
+          2,
+          3,
+          9,
+          5,
+          13,
+          7,
+          6
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 13,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          8,
+          10,
+          12,
+          15,
+          1,
+          2,
+          14,
+          4,
+          11,
+          3,
+          9,
+          6,
+          7,
+          13,
+          5
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 14,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          15,
+          12,
+          10,
+          8,
+          11,
+          4,
+          14,
+          2,
+          3,
+          9,
+          5,
+          13,
+          7,
+          6
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 15,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          8,
+          10,
+          12,
+          15,
+          11,
+          4,
+          14,
+          2,
+          3,
+          9,
+          5,
+          13,
+          7,
+          6
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 16,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          8,
+          10,
+          12,
+          15,
+          14,
+          4,
+          11,
+          3,
+          2,
+          9,
+          5,
+          13,
+          7,
+          6
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 17,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          15,
+          12,
+          10,
+          8,
+          14,
+          4,
+          11,
+          3,
+          2,
+          9,
+          5,
+          13,
+          7,
+          6
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 18,
+        "matched_class": "untwisted_gf16_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          10,
+          8,
+          12,
+          15,
+          14,
+          4,
+          11,
+          3,
+          2,
+          9,
+          5,
+          13,
+          7,
+          6
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 19,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          8,
+          10,
+          12,
+          15,
+          1,
+          4,
+          14,
+          2,
+          3,
+          11,
+          9,
+          6,
+          7,
+          13,
+          5
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 20,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          8,
+          1,
+          15,
+          12,
+          10,
+          2,
+          14,
+          4,
+          11,
+          3,
+          7,
+          6,
+          9,
+          5,
+          13
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 21,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          8,
+          10,
+          12,
+          15,
+          14,
+          4,
+          11,
+          3,
+          2,
+          13,
+          5,
+          9,
+          6,
+          7
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 22,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          15,
+          12,
+          10,
+          8,
+          14,
+          4,
+          11,
+          3,
+          2,
+          13,
+          5,
+          9,
+          6,
+          7
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "sol_index": 23,
+        "matched_class": "twisted_clebsch",
+        "vertex_perm": [
+          0,
+          1,
+          15,
+          12,
+          10,
+          8,
+          11,
+          4,
+          14,
+          2,
+          3,
+          13,
+          5,
+          9,
+          6,
+          7
+        ],
+        "color_perm": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "logical_dependency": "ZERO external census! Depends ONLY on R(3,3)=6 (elementary), uniqueness of C_5 on K_5 (elementary), 1 Stage-1 exhaustion 2WL DRUP, explicit verified isomorphisms, and 2 Stage-2 K_17^(3) extension 2WL DRUPs."
+  },
+  "r3_K4minus_group_lb_probes": {
+    "Z_3 (4x3) on N=12": {
+      "N": 12,
+      "implies_lb": 13,
+      "num_orbits": 76,
+      "orbit_reps": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          1,
+          10
+        ],
+        [
+          0,
+          1,
+          11
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          3,
+          8
+        ],
+        [
+          0,
+          3,
+          9
+        ],
+        [
+          0,
+          3,
+          10
+        ],
+        [
+          0,
+          3,
+          11
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          4,
+          9
+        ],
+        [
+          0,
+          4,
+          10
+        ],
+        [
+          0,
+          4,
+          11
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          5,
+          7
+        ],
+        [
+          0,
+          5,
+          8
+        ],
+        [
+          0,
+          5,
+          9
+        ],
+        [
+          0,
+          5,
+          10
+        ],
+        [
+          0,
+          5,
+          11
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          6,
+          8
+        ],
+        [
+          0,
+          6,
+          9
+        ],
+        [
+          0,
+          6,
+          10
+        ],
+        [
+          0,
+          6,
+          11
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          7,
+          9
+        ],
+        [
+          0,
+          7,
+          10
+        ],
+        [
+          0,
+          7,
+          11
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          8,
+          10
+        ],
+        [
+          0,
+          8,
+          11
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          9,
+          11
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          3,
+          4,
+          9
+        ],
+        [
+          3,
+          4,
+          10
+        ],
+        [
+          3,
+          4,
+          11
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          3,
+          6,
+          8
+        ],
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          3,
+          6,
+          10
+        ],
+        [
+          3,
+          6,
+          11
+        ],
+        [
+          3,
+          7,
+          8
+        ],
+        [
+          3,
+          7,
+          9
+        ],
+        [
+          3,
+          7,
+          10
+        ],
+        [
+          3,
+          7,
+          11
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          3,
+          8,
+          10
+        ],
+        [
+          3,
+          8,
+          11
+        ],
+        [
+          3,
+          9,
+          10
+        ],
+        [
+          3,
+          9,
+          11
+        ],
+        [
+          3,
+          10,
+          11
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          7,
+          9
+        ],
+        [
+          6,
+          7,
+          10
+        ],
+        [
+          6,
+          7,
+          11
+        ],
+        [
+          6,
+          9,
+          10
+        ],
+        [
+          6,
+          9,
+          11
+        ],
+        [
+          6,
+          10,
+          11
+        ],
+        [
+          9,
+          10,
+          11
+        ]
+      ],
+      "orbit_colors": [
+        0,
+        0,
+        2,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "lym_cs_exact_upper_bounds": {
+    "GR_2_2_0_2": {
+      "r": 2,
+      "m": 2,
+      "upper_bound": 489,
+      "N1": 486,
+      "N2": 3
+    },
+    "GR_2_2_0_3": {
+      "r": 3,
+      "m": 2,
+      "upper_bound": 23331,
+      "N1": 23320,
+      "N2": 11
+    },
+    "GR_2_2_0_4": {
+      "r": 4,
+      "m": 2,
+      "upper_bound": 272205,
+      "N1": 272184,
+      "N2": 21
+    },
+    "GR_2_2_0_5": {
+      "r": 5,
+      "m": 2,
+      "upper_bound": 1734845,
+      "N1": 1734812,
+      "N2": 33
+    },
+    "GR_2_2_0_6": {
+      "r": 6,
+      "m": 2,
+      "upper_bound": 7737829,
+      "N1": 7737780,
+      "N2": 49
+    },
+    "GR_2_2_0_8": {
+      "r": 8,
+      "m": 2,
+      "upper_bound": 80077473,
+      "N1": 80077384,
+      "N2": 89
+    },
+    "GR_2_2_0_10": {
+      "r": 10,
+      "m": 2,
+      "upper_bound": 485064123,
+      "N1": 485063982,
+      "N2": 141
+    },
+    "GR_2_3_0_2": {
+      "r": 2,
+      "m": 3,
+      "upper_bound": 29403603081053,
+      "N1": 29403603077402,
+      "N2": 3644,
+      "N3": 7
+    }
+  },
+  "GR_sym_2_2_0_3_exact": {
+    "name": "GR_sym_2_2_0_3_eq_14",
+    "exact_value": 14,
+    "lb_n": 13,
+    "lb_num_objs": 14,
+    "lb_coloring": [
+      1,
+      2,
+      1,
+      0,
+      2,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1,
+      2,
+      2
+    ],
+    "ub_n": 14,
+    "ub_num_objs": 15,
+    "ub_num_clauses": 816,
+    "drup_file": "GR_sym_2_2_0_3_eq_14_n14.drup",
+    "drup_rup_steps": 2181,
+    "drup_deletions": 1906
+  }
+}

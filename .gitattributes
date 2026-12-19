@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.cnf text eol=lf
+*.drup text eol=lf
+*.lean text eol=lf
+*.toml text eol=lf
+*.sh text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+lean-toolchain text eol=lf

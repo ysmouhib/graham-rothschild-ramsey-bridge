@@ -9,6 +9,7 @@ authors:
     email: "ysmouhib@gmail.com"
 repository-code: "https://github.com/ysmouhib/graham-rothschild-ramsey-bridge"
 url: "https://github.com/ysmouhib/graham-rothschild-ramsey-bridge"
+doi: "10.5281/zenodo.25449358"
 version: "1.0.0"
 date-released: "2026-12-19"
 license: MIT

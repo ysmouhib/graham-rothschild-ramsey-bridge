@@ -4,6 +4,7 @@
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean/lean-toolchain)
 [![Verifier](https://img.shields.io/badge/verifier-Python%203.11%2B%20stdlib%20zero--float-brightgreen.svg)](verify_all.py)
 [![Certificates](https://img.shields.io/badge/certificates-51%20SHA--256%20verified-007ec6.svg)](manifest.json)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25449358-007ec6.svg)](https://doi.org/10.5281/zenodo.25449358)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Author:** Younes Mouhib (Independent Researcher · `ysmouhib@gmail.com`)
@@ -78,4 +79,4 @@ graham-rothschild-ramsey-bridge/
 
 Part of the formal Ramsey & Hales–Jewett verification ecosystem alongside [`hj-vdw-reproducibility`](https://github.com/ysmouhib/hj-vdw-reproducibility), [`hales-jewett-explorer`](https://github.com/ysmouhib/hales-jewett-explorer), [`ramsey-vdw-upper-bounds`](https://github.com/ysmouhib/ramsey-vdw-upper-bounds), [`vdw-exact-research`](https://github.com/ysmouhib/vdw-exact-research), [`ramsey-bounds-repo`](https://github.com/ysmouhib/ramsey-bounds-repo), and [`poly-vdw-upper-bounds`](https://github.com/ysmouhib/poly-vdw-upper-bounds).
 
-Released under the [MIT License](LICENSE). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+Released under the [MIT License](LICENSE). Zenodo Concept DOI: [`10.5281/zenodo.25449358`](https://doi.org/10.5281/zenodo.25449358). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).

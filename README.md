@@ -48,7 +48,7 @@ python lean/audit_lean_axioms.py
 ### 3. Part C — Folkman Walls, Zero-Census $R_3(4,4) \le 19$, $r_3(K_4^-) \ge 13$ & Split-Cube LYM (`part_c_gr_bridge/`, `lean/GRBridgeParts/`)
 
 - **Parameter-Word Composition & Folkman Walls (`Part1`, `Part2`):** Associative functorial composition (`composePW_assoc`, `gr_t1_iff_dr_t0`), Folkman wall obstruction (`folkman_wall_obstruction`), and bracket singleton infinity (`bracket_gr_singleton_infinite`).
-- **Zero-Census Hypergraph Parity & Clebsch $K_4^-$ Exactness (`Part3`, `CERT_GR_EXACT_AND_K4MINUS.json`, `CERT_STEP3_ZERO_CENSUS_AND_LYM.json`, `13` `.drup` proofs):** Pure-kernel `R_4_4_3_le_19`, `odd_parity_ridge_tightness_17`, `r3_K4minus_ge_13` ($12$-vertex $K_4^-$-free 3-graph + Clebsch $K_{17}$ class-1/class-2 & Kalbfleisch–Stanton $K_{16}$ zero-census 2WL DRUPs).
+- **Zero-Census Hypergraph Parity & Clebsch $`K_4^-`$ Exactness (`Part3`, `CERT_GR_EXACT_AND_K4MINUS.json`, `CERT_STEP3_ZERO_CENSUS_AND_LYM.json`, `13` `.drup` proofs):** Pure-kernel `R_4_4_3_le_19`, `odd_parity_ridge_tightness_17`, `r3_K4minus_ge_13` ($`12`$-vertex $`K_4^-`$-free 3-graph + Clebsch $`K_{17}`$ class-1/class-2 & Kalbfleisch–Stanton $`K_{16}`$ zero-census 2WL DRUPs).
 - **Boolean Split-Cube LYM Collapse (`Part4`):** Pure-kernel Cauchy–Schwarz / LYM step (`split_cube_lym_cs_step`).
 
 ---
